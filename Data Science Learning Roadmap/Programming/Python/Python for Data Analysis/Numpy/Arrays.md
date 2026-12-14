@@ -82,3 +82,7 @@ arr[0][2] == 3
 
 Indexing on a two-dimensional array, I find it helpful to think of axis 0 as the "rows" of the array and axis 1 as the "columns."
 ![[Pasted image 20261024150355.png]]
+
+It is good practice to see the indexing as follows, especially as the dimensions get bigger and bigger: the first index is the axis, the second is the row, the third is the column. 
+
+Remember that SLICING is not the same as picking out a value, and this is clear when we use the : value instead of a comma which seperates the axes. Slicing selects UP TO a certain value. So [:2] selects up to the 3rd row, technically.
